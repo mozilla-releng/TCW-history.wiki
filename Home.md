@@ -6,6 +6,6 @@ This repository and wiki have information on upcoming and past TCWs. It is somew
 * [[TCW Use Cases]] - Operation patterns that mostly apply to maintenance windows.
 
 # Upcoming TCWs
-* [[2016-11-19 TCW]] - there is both a project and a milestone for this date - please use those for related issues
+* 2017-03-25 - (not yet confirmed) [milestone](https://github.com/mozilla-releng/TCW-history/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A%222017-03-25%20TCW%22%20) for this date - please use for related issues
 
 [[Prior TCWs]]
